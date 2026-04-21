@@ -970,5 +970,65 @@
         "present_value_enf": 1270.6066945606694,
         "present_value_altin": 1791.4776737459838,
         "date": "2026-04-21 21:50:18"
+    },
+    {
+        "month": 6,
+        "year": 2019,
+        "amount": 3200,
+        "present_value": 24538.588898048914,
+        "present_value_usd": 24538.588898048914,
+        "present_value_enf": 29923.325635103924,
+        "present_value_altin": 89518.48940269751,
+        "date": "2026-04-21 21:56:40"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7530.656648730465,
+        "present_value_usd": 7530.656648730465,
+        "present_value_enf": 8657.875980042765,
+        "present_value_altin": 24367.728508609984,
+        "date": "2026-04-21 22:07:46"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7530.656648730465,
+        "present_value_usd": 7530.656648730465,
+        "present_value_enf": 8657.875980042765,
+        "present_value_altin": 24367.728508609984,
+        "date": "2026-04-21 22:12:26"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7530.656648730465,
+        "present_value_usd": 7530.656648730465,
+        "present_value_enf": 8657.875980042765,
+        "present_value_altin": 24367.728508609984,
+        "date": "2026-04-21 22:12:36"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7530.656648730465,
+        "present_value_usd": 7530.656648730465,
+        "present_value_enf": 8657.875980042765,
+        "present_value_altin": 24367.728508609984,
+        "date": "2026-04-21 22:12:47"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7530.656648730465,
+        "present_value_usd": 7530.656648730465,
+        "present_value_enf": 8657.875980042765,
+        "present_value_altin": 24367.728508609984,
+        "date": "2026-04-21 22:12:52"
     }
 ]

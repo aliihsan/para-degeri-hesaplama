@@ -342,7 +342,7 @@ $currentMonth = (int) date('n');
             <!-- Altın Kartı -->
             <?php if (isset($results['altin'])): ?>
                 <div class="result-card success">
-                    <div class="card-label altin">🪙 Altın Bazlı</div>
+                    <div class="card-label altin">🟡 Altın Bazlı</div>
                     <span class="card-value altin"><?= number_format(round($results['altin']), 0, ',', '.') ?> TL</span>
                     <div class="card-meta">
                         <?= htmlspecialchars($turkishMonths[$selectedMonth] . ' ' . $selectedYear) ?> →
@@ -351,7 +351,7 @@ $currentMonth = (int) date('n');
                 </div>
             <?php elseif (isset($errors['altin'])): ?>
                 <div class="result-card error">
-                    <div class="card-label altin">🪙 Altın Bazlı</div>
+                    <div class="card-label altin">🟡 Altın Bazlı</div>
                     <?= htmlspecialchars($errors['altin']) ?>
                 </div>
             <?php endif; ?>
