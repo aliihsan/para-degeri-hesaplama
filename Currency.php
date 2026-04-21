@@ -15,7 +15,7 @@ class Currency
         $this->endDate = date('d-m-Y');
 
         // EVDS API URL'si
-        $this->url = "https://evds2.tcmb.gov.tr/service/evds/series=TP.DK.USD.S.YTL&startDate=$this->startDate&endDate=$this->endDate&type=json&frequency=8&aggregation_types=avg";
+        $this->url = "https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.DK.USD.S.YTL&startDate=$this->startDate&endDate=$this->endDate&type=json&frequency=8&aggregation_types=avg";
 
         // HTTP Header'ı (KEY'inizi buraya girin)
         $this->headers = array(
