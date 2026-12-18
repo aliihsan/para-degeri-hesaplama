@@ -361,5 +361,6 @@ $currentMonth = (int) date('n');
 
     <a href="queries.php" class="queries-link">Tüm Sorguları Görüntüle</a>
 </div>
+
 </body>
 </html>

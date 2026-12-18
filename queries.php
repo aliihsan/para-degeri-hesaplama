@@ -61,10 +61,13 @@ function fmtTL($val) {
         .qr-badge.usd   { background: #eff6ff; color: #2563eb; }
         .qr-badge.enf   { background: #fff7ed; color: #c2410c; }
         .qr-badge.altin { background: #fffbeb; color: #b45309; }
-        .query-rerun { font-size: .8rem; color: var(--primary); text-decoration: none; margin-top: .5rem; display: inline-block; }
-        .query-rerun:hover { text-decoration: underline; }
+        .query-links { margin-top: .5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+        .query-link { font-size: .8rem; color: var(--primary); text-decoration: none; }
+        .query-link:hover { text-decoration: underline; }
         .back-link { display: inline-block; margin-top: 2rem; color: var(--primary); text-decoration: none; font-weight: 500; }
         .back-link:hover { text-decoration: underline; }
+        .page-links { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; }
+        .page-links .back-link { margin-top: 0; }
         @media (max-width: 600px) { .container { padding: 1.25rem; } }
     </style>
 </head>
@@ -92,16 +95,25 @@ function fmtTL($val) {
                     <?php
                     $monthParam = isset($query['month']) ? '&month=' . $query['month'] : '';
                     ?>
-                    <a class="query-rerun"
-                       href="index.php?amount=<?= $query['amount'] ?>&year=<?= $query['year'] ?><?= $monthParam ?>">
-                        ↺ Tekrar sorgula
-                    </a>
+                    <div class="query-links">
+                        <a class="query-link"
+                           href="index.php?amount=<?= $query['amount'] ?>&year=<?= $query['year'] ?><?= $monthParam ?>">
+                            ↺ Tekrar sorgula
+                        </a>
+                        <a class="query-link"
+                           href="sorgu.php?amount=<?= $query['amount'] ?>&year=<?= $query['year'] ?><?= $monthParam ?>">
+                            🔗 Sonuç sayfasını görüntüle
+                        </a>
+                    </div>
                 </li>
             <?php endforeach; ?>
         </ul>
     <?php endif; ?>
 
-    <a href="index.php" class="back-link">← Ana Sayfaya Dön</a>
+    <div class="page-links">
+        <a href="asgari-ucret.php" class="back-link">Asgari Ücretler →</a>
+        <a href="index.php" class="back-link">← Ana Sayfaya Dön</a>
+    </div>
 </div>
 </body>
 </html>

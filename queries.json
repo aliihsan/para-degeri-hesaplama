@@ -1,85 +1,5 @@
 [
     {
-        "month": 3,
-        "year": 2026,
-        "amount": 50000,
-        "present_value": 57650.07455927251,
-        "present_value_usd": 57650.07455927251,
-        "present_value_enf": 58586.482258994,
-        "present_value_altin": 46435.78868196914,
-        "date": "2026-12-09 04:34:56"
-    },
-    {
-        "month": 3,
-        "year": 2025,
-        "amount": 50000,
-        "present_value": 68726.16061375964,
-        "present_value_usd": 68726.16061375964,
-        "present_value_enf": 76669.46590389858,
-        "present_value_altin": 92397.20639306204,
-        "date": "2026-12-09 04:34:56"
-    },
-    {
-        "month": 5,
-        "year": 1980,
-        "amount": 10000,
-        "present_value": 6772466219.236397,
-        "present_value_usd": 6772466219.236397,
-        "present_value_enf": null,
-        "present_value_altin": 52589001560.0624,
-        "date": "2026-12-09 06:01:56"
-    },
-    {
-        "month": 5,
-        "year": 1980,
-        "amount": 10000,
-        "present_value": 6772466219.236397,
-        "present_value_usd": 6772466219.236397,
-        "present_value_enf": null,
-        "present_value_altin": 52589001560.0624,
-        "date": "2026-12-09 06:03:08"
-    },
-    {
-        "month": 5,
-        "year": 1980,
-        "amount": 10000,
-        "present_value": 6772466219.236397,
-        "present_value_usd": 6772466219.236397,
-        "present_value_enf": null,
-        "present_value_altin": 52589001560.0624,
-        "date": "2026-12-09 06:03:15"
-    },
-    {
-        "month": 5,
-        "year": 1980,
-        "amount": 10000,
-        "present_value": 6772466219.236397,
-        "present_value_usd": 6772466219.236397,
-        "present_value_enf": null,
-        "present_value_altin": 52589001560.0624,
-        "date": "2026-12-09 06:03:18"
-    },
-    {
-        "month": 5,
-        "year": 1985,
-        "amount": 15000,
-        "present_value": 1451849779.5501645,
-        "present_value_usd": 1451849779.5501645,
-        "present_value_enf": null,
-        "present_value_altin": 18504784995.425434,
-        "date": "2026-12-09 06:06:04"
-    },
-    {
-        "month": 5,
-        "year": 1985,
-        "amount": 15000,
-        "present_value": 1451849779.5501645,
-        "present_value_usd": 1451849779.5501645,
-        "present_value_enf": null,
-        "present_value_altin": 18504784995.425434,
-        "date": "2026-12-09 06:06:06"
-    },
-    {
         "month": 5,
         "year": 1985,
         "amount": 15000,
@@ -9828,5 +9748,255 @@
         "present_value_enf": 1095.6399028157477,
         "present_value_altin": 2687.947532094729,
         "date": "2026-12-17 20:45:13"
+    },
+    {
+        "month": 5,
+        "year": 2019,
+        "amount": 100,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 1095.6399028157477,
+        "present_value_altin": 2687.947532094729,
+        "date": "2026-12-17 22:47:14"
+    },
+    {
+        "month": 2,
+        "year": 2021,
+        "amount": 1000,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 8747.181503002148,
+        "present_value_altin": 16298.585760908982,
+        "date": "2026-12-17 22:47:17"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 22:47:29"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 22:47:32"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 22:52:22"
+    },
+    {
+        "month": 1,
+        "year": 2015,
+        "amount": 10,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 180.9019729410914,
+        "present_value_altin": 718.8303657106301,
+        "date": "2026-12-17 22:52:53"
+    },
+    {
+        "month": 1,
+        "year": 2015,
+        "amount": 10,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 180.9019729410914,
+        "present_value_altin": 718.8303657106301,
+        "date": "2026-12-17 23:05:02"
+    },
+    {
+        "month": 1,
+        "year": 2015,
+        "amount": 10,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 180.9019729410914,
+        "present_value_altin": 718.8303657106301,
+        "date": "2026-12-17 23:06:55"
+    },
+    {
+        "month": 1,
+        "year": 2015,
+        "amount": 10,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 180.9019729410914,
+        "present_value_altin": 718.8303657106301,
+        "date": "2026-12-17 23:06:59"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 23:07:02"
+    },
+    {
+        "month": 6,
+        "year": 2010,
+        "amount": 100,
+        "present_value": null,
+        "present_value_usd": null,
+        "present_value_enf": 2559.1335517817743,
+        "present_value_altin": 10799.151049175076,
+        "date": "2026-12-17 23:09:05"
+    },
+    {
+        "month": 5,
+        "year": 2015,
+        "amount": 1000,
+        "present_value": 19257.741603221893,
+        "present_value_usd": 19257.741603221893,
+        "present_value_enf": 17368.947913779826,
+        "present_value_altin": 66272.58429175268,
+        "date": "2026-12-17 23:16:07"
+    },
+    {
+        "month": 5,
+        "year": 1980,
+        "amount": 10000,
+        "present_value": 6791346281.761341,
+        "present_value_usd": 6791346281.761341,
+        "present_value_enf": null,
+        "present_value_altin": 52589001560.0624,
+        "date": "2026-12-17 23:16:18"
+    },
+    {
+        "month": 5,
+        "year": 2015,
+        "amount": 1000,
+        "present_value": 19257.741603221893,
+        "present_value_usd": 19257.741603221893,
+        "present_value_enf": 17368.947913779826,
+        "present_value_altin": 66272.58429175268,
+        "date": "2026-12-17 23:16:18"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": 43407.144012791716,
+        "present_value_usd": 43407.144012791716,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 23:16:26"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": 43407.144012791716,
+        "present_value_usd": 43407.144012791716,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-17 23:16:40"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": 43407.144012791716,
+        "present_value_usd": 43407.144012791716,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-18 05:26:52"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": 43407.144012791716,
+        "present_value_usd": 43407.144012791716,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-18 05:26:58"
+    },
+    {
+        "month": 1,
+        "year": 2008,
+        "amount": 1000,
+        "present_value": 43407.144012791716,
+        "present_value_usd": 43407.144012791716,
+        "present_value_enf": 30833.607917736033,
+        "present_value_altin": 206174.61773700302,
+        "date": "2026-12-18 06:34:27"
+    },
+    {
+        "month": 9,
+        "year": 2021,
+        "amount": 2000,
+        "present_value": 11973.572276977922,
+        "present_value_usd": 11973.572276977922,
+        "present_value_enf": 15878.77199626331,
+        "present_value_altin": 28653.01005121231,
+        "date": "2026-12-18 06:34:41"
+    },
+    {
+        "month": 6,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7484.220731490002,
+        "present_value_usd": 7484.220731490002,
+        "present_value_enf": 9725.850330281213,
+        "present_value_altin": 15951.598579040854,
+        "date": "2026-12-18 06:40:00"
+    },
+    {
+        "month": 9,
+        "year": 2021,
+        "amount": 2000,
+        "present_value": 11973.572276977922,
+        "present_value_usd": 11973.572276977922,
+        "present_value_enf": 15878.77199626331,
+        "present_value_altin": 25954.27017148686,
+        "date": "2026-12-18 06:42:38"
+    },
+    {
+        "month": 9,
+        "year": 2021,
+        "amount": 2000,
+        "present_value": 11973.572276977922,
+        "present_value_usd": 11973.572276977922,
+        "present_value_enf": 15878.77199626331,
+        "present_value_altin": 25954.27017148686,
+        "date": "2026-12-18 06:42:40"
+    },
+    {
+        "month": 1,
+        "year": 2020,
+        "amount": 2000,
+        "present_value": 17221.12912896516,
+        "present_value_usd": 17221.12912896516,
+        "present_value_enf": 20296.517677706473,
+        "present_value_altin": 40998.355207948705,
+        "date": "2026-12-18 06:42:51"
+    },
+    {
+        "month": 6,
+        "year": 2020,
+        "amount": 1000,
+        "present_value": 7484.220731490002,
+        "present_value_usd": 7484.220731490002,
+        "present_value_enf": 9725.850330281213,
+        "present_value_altin": 15951.598579040854,
+        "date": "2026-12-18 06:44:25"
     }
 ]

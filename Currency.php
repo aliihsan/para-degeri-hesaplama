@@ -45,7 +45,8 @@ class Currency
             throw new Exception('cURL Hatası: ' . curl_error($ch));
         }
 
-        curl_close($ch);
+        // PHP 8.0+ cURL tutamaçları referans kalmadığında otomatik serbest bırakılır;
+        // curl_close() çağrısı gerekmez.
     }
 
     public function parseData()
